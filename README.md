@@ -3,7 +3,7 @@
 A responsive, editorial-style sportswear storefront built with semantic HTML, CSS, and vanilla JavaScript.
 
 ## Current experience
-- Campaign film section designed for scroll-controlled playback.
+- Campaign film section with scroll-controlled playback.
 - Responsive navigation and mobile layout.
 - Product collection with category filters.
 - Shopping bag with quantity controls and subtotal calculation.
@@ -11,7 +11,8 @@ A responsive, editorial-style sportswear storefront built with semantic HTML, CS
 - Newsletter interaction placeholder.
 
 ## Run locally
-This is a static site. From the repository root, run:
+
+This is a plain static site with no build step. From the repository root, run:
 
 ```bash
 python -m http.server 4173
@@ -19,23 +20,22 @@ python -m http.server 4173
 
 Then open http://localhost:4173.
 
-You can also use any static hosting provider (including GitHub Pages or Vercel).
+## Campaign video
 
-## Campaign video asset
-
-The campaign video is intentionally **not included in this first source commit**. The page expects it at:
+The committed campaign video is:
 
 ```
-/media/campaign-film.mp4
+media/campaign-film-github.mp4
 ```
 
-Place the optimized MP4 at `public/media/campaign-film.mp4` if using Vite, or `media/campaign-film.mp4` at the root for this plain static version. The video should be H.264 MP4, muted, and web-optimized with the `faststart` flag.
+The page references it as `media/campaign-film-github.mp4`. Keep the filename and directory in sync with the `src` attribute on the `campaignVideo` element in `index.html`.
 
-The source clip was inspected as 1280×720, 30 fps, approximately 11.6 seconds. A web-optimized copy was produced locally, but the repository upload integration used for this initial commit cannot transfer binary media files. Until the asset is uploaded, the campaign section displays a fallback message instead of a broken player.
+Video details: H.264 MP4, 1280×720, 24 fps, 11.625 seconds, approximately 761 KB. The video is muted and inline, and its playback position is controlled by the campaign section's scroll progress.
 
-## Important production gaps
+## Prototype limitations
+
 This is a frontend prototype, not a live commerce backend:
-- Product catalogue and prices are sample data in `index.html`.
+- Product catalogue and prices are illustrative sample data in `index.html`.
 - Bag state is in memory and is lost on refresh.
 - Checkout does not create orders or collect payment.
 - Account and newsletter flows are not connected to services.
@@ -43,5 +43,10 @@ This is a frontend prototype, not a live commerce backend:
 
 Do not accept real customer payments until the backend, payment verification/webhooks, order lifecycle, and security controls are implemented and tested.
 
+## Deployment
+
+The repository contains a root-level static site. No Vercel project connected to this repository was found during the latest deployment check. Configure a static host before treating the site as live, then verify the film on desktop and a real mobile device.
+
 ## Brand
+
 The temporary storefront identity is **STRATA®**. Rename it once the final brand name and identity are confirmed.
