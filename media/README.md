@@ -1,7 +1,11 @@
 # Campaign media
 
-Place the optimized campaign MP4 in this directory as `campaign-film.mp4`.
+The campaign video is committed in this directory as:
 
-Expected browser path: `/media/campaign-film.mp4`.
+`campaign-film-github.mp4`
 
-The video file is not committed yet because the connected GitHub file-writing operation only supports UTF-8 text files. Do not replace this note with a placeholder MP4; upload the real campaign source as a binary asset when using Git/GitHub's normal media upload path.
+The HTML page loads it from:
+
+`media/campaign-film-github.mp4`
+
+Keep this filename and path in sync with the video `src` in the root `index.html`. The asset is an H.264 MP4 (1280×720, 24 fps, 11.625 seconds).
