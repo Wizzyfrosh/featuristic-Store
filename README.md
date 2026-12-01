@@ -25,12 +25,12 @@ Then open http://localhost:4173.
 The committed campaign video is:
 
 ```
-media/campaign-film-github.mp4
+media/campaign-film-github-optimized.mp4
 ```
 
-The page references it as `media/campaign-film-github.mp4`. Keep the filename and directory in sync with the `src` attribute on the `campaignVideo` element in `index.html`.
+The page references it as `media/campaign-film-github-optimized.mp4`. Keep the filename and directory in sync with the `src` attribute on the `campaignVideo` element in `index.html`.
 
-Video details: H.264 MP4, 1280×720, 24 fps, 11.625 seconds, approximately 761 KB. The video is muted and inline, and its playback position is controlled by the campaign section's scroll progress.
+Video details: H.264 MP4, 1280×720, 24 fps, 11.625 seconds, approximately 2.32 MB, encoded with keyframes every 0.5 seconds for more responsive seeking. The video is muted and inline, and its playback position is controlled by the campaign section's scroll progress.
 
 ## Prototype limitations
 
